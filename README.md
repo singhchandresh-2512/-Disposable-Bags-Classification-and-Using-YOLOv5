@@ -4,3 +4,4 @@ This Dataset Contains Synthetic Images of Plastic, Paper, and Garbage Bags. The 
 
 Inspiration
 I want to create a dataset that could be used for image classification in different settings. The dataset can be used to train a CNN model for image detection and segmentation tasks in domains like agriculture, recycling, and many more.
+dataset:- /kaggle/input/plastic-paper-garbage-bag-synthetic-images
